@@ -123,8 +123,13 @@
     - 3X-UI :
         icon: 3xui.png
         href: {{HOMEPAGE_VAR_3XUI_URL}}
-        description: Exit node
+        description: Silver
     
+    - 3X-UI :
+        icon: 3xui.png
+        href: {{HOMEPAGE_VAR_3XUI_ONYX_URL}}
+        description: Onyx
+
     - 3X-UI local:
         icon: 3xui.png
         href: https://pannel.homelab.ru/admin
