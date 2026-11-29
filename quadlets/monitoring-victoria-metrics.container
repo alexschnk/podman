@@ -18,7 +18,7 @@ Volume=/home/alex/configs/apps/monitoring/prometheus.yml:/etc/prometheus/prometh
 Volume=/home/alex/data/monitoring/password:/password:Z,ro
 Volume=/home/alex/data/monitoring/password_onyx:/password_onyx:Z,ro
 
-Exec=--storageDataPath=/victoria-metrics-data --retentionPeriod=30d --httpListenAddr=:8428 --promscrape.config=/etc/prometheus/prometheus.yml
+Exec=--storageDataPath=/victoria-metrics-data --retentionPeriod=7d --httpListenAddr=:8428 --promscrape.config=/etc/prometheus/prometheus.yml
 
 AutoUpdate=registry
 
