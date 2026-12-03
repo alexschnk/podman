@@ -16,6 +16,8 @@ PublishPort=127.0.0.1:8083:8081
 
 Volume=/home/alex/shares/metube:/downloads:z
 
+Environment=ALLOW_PRIVATE_ADDRESSES=true
+
 AutoUpdate=registry
 
 [Service]
