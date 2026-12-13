@@ -14,5 +14,5 @@ http:
     adguardhome:
       loadBalancer:
         servers:
-          - url: "http://adguardhome:8080"            # Change IP Address to your proxmox instance
+          - url: "http://host.containers.internal:8080"            # Change IP Address to your proxmox instance
         passHostHeader: true
