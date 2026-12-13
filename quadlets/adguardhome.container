@@ -6,7 +6,8 @@ After=network-online.target
 [Container]
 ContainerName=adguardhome
 Image=docker.io/adguard/adguardhome:latest
-Network=host
+Network=proxy.network
+PublishPort=53:5353/udp
 
 NoNewPrivileges=true
 ReadOnly=true

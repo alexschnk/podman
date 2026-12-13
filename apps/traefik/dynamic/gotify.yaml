@@ -13,5 +13,5 @@ http:
     gotify:
       loadBalancer:
         servers:
-          - url: "http://127.0.0.1:8087"            # Change IP Address to your proxmox instance
+          - url: "http://gotify:80"            # Change IP Address to your proxmox instance
         passHostHeader: true

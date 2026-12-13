@@ -13,6 +13,6 @@ http:
     pannel:
       loadBalancer:
         servers:
-          - url: "http://127.0.0.1:8081"            # Change IP Address to your proxmox instance
+          - url: "http://pannel:2053"            # Change IP Address to your proxmox instance
         passHostHeader: true
 

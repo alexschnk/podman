@@ -12,7 +12,7 @@ ReadOnly=true
 DropCapability=all
 UserNS=keep-id
 
-PublishPort=127.0.0.1:8094:3456
+Network=proxy.network
 
 Volume=/home/alex/data/vikunja/files:/app/vikunja/files:Z
 Volume=/home/alex/data/vikunja/db:/db:Z

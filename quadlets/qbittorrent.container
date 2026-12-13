@@ -9,7 +9,7 @@ ContainerName=qbittorrent
 
 NoNewPrivileges=true
 
-PublishPort=127.0.0.1:8082:8080
+Network=proxy.network
 
 Volume=/home/alex/data/qbittorrent/config:/config:Z
 Volume=/home/alex/shares/qbittorrent:/downloads:z

@@ -10,8 +10,8 @@ ContainerName=pannel
 NoNewPrivileges=true
 DropCapability=all
 
+Network=proxy.network
 PublishPort=39664:39664/tcp
-PublishPort=127.0.0.1:8081:2053
 
 Volume=/home/alex/data/pannel:/etc/x-ui:Z
 
