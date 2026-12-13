@@ -13,5 +13,5 @@ http:
     forgejo:
       loadBalancer:
         servers:
-          - url: "http://127.0.0.1:8086"            # Change IP Address to your proxmox instance
+          - url: "http://forgejo:3000"            # Change IP Address to your proxmox instance
         passHostHeader: true

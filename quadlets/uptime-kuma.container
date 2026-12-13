@@ -13,7 +13,6 @@ DropCapability=all
 AddCapability=CAP_SETUID
 AddCapability=CAP_SETGID
 
-PublishPort=127.0.0.1:8085:3001
 Network=proxy.network
 
 Volume=/home/alex/data/uptime-kuma:/app/data:Z

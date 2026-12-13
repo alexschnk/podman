@@ -14,5 +14,5 @@ http:
     homepage:
       loadBalancer:
         servers:
-          - url: "http://127.0.0.1:8088"            # Change IP Address to your proxmox instance
+          - url: "http://homepage:3000"            # Change IP Address to your proxmox instance
         passHostHeader: true

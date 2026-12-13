@@ -14,5 +14,5 @@ http:
     syncthing:
       loadBalancer:
         servers:
-          - url: "http://127.0.0.1:8089"            # Change IP Address to your proxmox instance
+          - url: "http://syncthing:8384"            # Change IP Address to your proxmox instance
         passHostHeader: true

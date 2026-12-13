@@ -13,12 +13,12 @@ http:
     authelia:
       loadBalancer:
         servers:
-          - url: "http://127.0.0.1:9091"
+          - url: "http://authelia:9091"
 
   middlewares:
     authelia:
       forwardAuth:
-        address: "http://127.0.0.1:9091/api/verify?rd=https://auth.homelab.ru"
+        address: "http://authelia:9091/api/verify?rd=https://auth.homelab.ru"
         trustForwardHeader: true
         authResponseHeaders:
           - Remote-User

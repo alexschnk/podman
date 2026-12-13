@@ -9,7 +9,7 @@ Image=codeberg.org/forgejo/forgejo:16
 
 NoNewPrivileges=true
 
-PublishPort=127.0.0.1:8086:3000
+Network=proxy.network
 PublishPort=222:22
 
 Volume=/home/alex/data/forgejo:/data:Z

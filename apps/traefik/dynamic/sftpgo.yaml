@@ -25,11 +25,11 @@ http:
     sftpgo:
       loadBalancer:
         servers:
-          - url: "http://127.0.0.1:8092"            # Change IP Address to your proxmox instance
+          - url: "http://sftpgo:8080"            # Change IP Address to your proxmox instance
         passHostHeader: true
         
     webdav:
       loadBalancer:
         servers:
-          - url: "http://127.0.0.1:8093"            # Change IP Address to your proxmox instance
+          - url: "http://sftpgo:10080"            # Change IP Address to your proxmox instance
         passHostHeader: true

@@ -15,7 +15,7 @@ AddCapability=CAP_SETUID
 AddCapability=CAP_SETGID
 AddCapability=CAP_DAC_OVERRIDE
 
-PublishPort=127.0.0.1:8089:8384
+Network=proxy.network
 PublishPort=21000:22000
 
 Volume=/home/alex/shares/syncthing/bases:/var/syncthing/bases:z

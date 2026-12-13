@@ -100,11 +100,6 @@
         href: https://sftpgo.homelab.ru
         description: Файловый сервер
 
-    - Stirling PDF:
-        icon: stirling-pdf.png
-        href: https://stirling-pdf.homelab.ru
-        description: PDF-редактор
-
     - Gotify:
         icon: gotify.png
         href: https://gotify.homelab.ru
