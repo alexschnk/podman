@@ -1,0 +1,33 @@
+[Unit]
+Description=Password vault
+Wants=network-online.target
+After=network-online.target
+
+[Container]
+ContainerName=vaultwarden
+Image=docker.io/vaultwarden/server:latest
+
+Network=proxy.network
+
+NoNewPrivileges=true
+ReadOnly=true
+DropCapability=all
+AddCapability=CAP_NET_BIND_SERVICE
+
+Volume=/home/alex/data/vaultwarden:/data:Z
+
+Environment=WEBSOCKET_ENABLED=true
+Environment=DOMAIN=https://vaultwarden.homelab.ru
+Environment=TZ=Europe/Moscow
+Environment=SIGNUPS_ALLOWED=true
+Environment=ADMIN_TOKEN='$argon2id$v=19$m=19456,t=2,p=1$b8yQKJh+mFboSNoAiypALlFCSl3rQLyonEaOoWXj8mE$0WpAlY7g4PmhoxPd9PGH/egcr3u8KGR110Qpm253HyE'
+#podman exec -it vaultwarden /vaultwarden hash --preset owasp
+
+AutoUpdate=registry
+
+[Service]
+Restart=always
+RestartSec=60s
+
+[Install]
+WantedBy=default.target

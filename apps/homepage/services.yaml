@@ -50,6 +50,11 @@
 
 - Сервисы:
    
+    - Vaultwarden:
+        icon: vaultwarden.png
+        href: https://vaultwarden.homelab.ru
+        description: Менеджер паролей
+
     - Forgejo:
         icon: forgejo.png
         href: https://forgejo.homelab.ru
