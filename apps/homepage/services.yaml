@@ -110,6 +110,11 @@
         href: https://gotify.homelab.ru
         description: Сервер пуш-уведомлений
 
+    - Trilium:
+        icon: trilium.png
+        href: https://trilium.homelab.ru 
+        description: База знаний
+    
     - Qbittorrent:
         icon: qbittorrent.png
         href: https://qbittorrent.homelab.ru
