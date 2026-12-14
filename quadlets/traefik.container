@@ -7,6 +7,7 @@ After=network-online.target
 Image=docker.io/library/traefik:latest
 ContainerName=traefik
 
+Network=vaultwarden.network
 Network=proxy.network
 PublishPort=80:80
 PublishPort=443:443

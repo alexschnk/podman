@@ -7,7 +7,7 @@ After=network-online.target
 ContainerName=vaultwarden
 Image=docker.io/vaultwarden/server:latest
 
-Network=proxy.network
+Network=vaultwarden.network
 
 NoNewPrivileges=true
 ReadOnly=true
