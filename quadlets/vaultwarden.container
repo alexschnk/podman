@@ -19,7 +19,7 @@ Volume=/home/alex/data/vaultwarden:/data:Z
 Environment=WEBSOCKET_ENABLED=true
 Environment=DOMAIN=https://vaultwarden.homelab.ru
 Environment=TZ=Europe/Moscow
-Environment=SIGNUPS_ALLOWED=true
+Environment=SIGNUPS_ALLOWED=false
 Environment=ADMIN_TOKEN='$argon2id$v=19$m=19456,t=2,p=1$b8yQKJh+mFboSNoAiypALlFCSl3rQLyonEaOoWXj8mE$0WpAlY7g4PmhoxPd9PGH/egcr3u8KGR110Qpm253HyE'
 #podman exec -it vaultwarden /vaultwarden hash --preset owasp
 
