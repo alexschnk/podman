@@ -125,11 +125,6 @@
         href: https://metube.homelab.ru
         description: Загрузчик видео YouTube
     
-    - Vikunja:
-        icon: vikunja.png
-        href: https://vikunja.homelab.ru
-        description: Таск-трекер
-
     - 3X-UI :
         icon: 3xui.png
         href: {{HOMEPAGE_VAR_3XUI_URL}}
