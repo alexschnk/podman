@@ -1,0 +1,21 @@
+http:
+
+  routers:
+    jellyfin:
+      entryPoints:
+        - "https"
+      rule: "Host(`jellyfin.homelab.ru`)"        # Change DOMAIN_NAME to yours
+      middlewares:
+        - security-headers@file
+      tls: {}
+      service: jellyfin
+
+
+  services:
+
+    jellyfin:
+      loadBalancer:
+        servers:
+          - url: "http://jellyfin:8096"            # Change IP Address to your proxmox instance
+        passHostHeader: true
+        
