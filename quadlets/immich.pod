@@ -1,0 +1,10 @@
+[Unit]
+Description=Immich
+
+[Pod]
+PodName=immich
+Network=proxy.network
+
+[Install]
+WantedBy=default.target
+

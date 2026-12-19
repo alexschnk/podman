@@ -130,6 +130,11 @@
         href: https://jellyfin.homelab.ru
         description: Медиа-сервер
     
+    - Immich:
+        icon: immich.png
+        href: https://immich.homelab.ru
+        description: Фото и видео 
+    
     - 3X-UI :
         icon: 3xui.png
         href: {{HOMEPAGE_VAR_3XUI_URL}}

@@ -1,0 +1,29 @@
+[Unit]
+Description=Valkey for Immich
+Wants=network-online.target 
+After=network-online.target 
+
+[Container]
+ContainerName=immich-redis
+Image=docker.io/valkey/valkey:9@sha256:3add1a336a920ea54770a001ab6feb3da5fceea96a40373a3a2cd469b815f0b7
+
+NoNewPrivileges=true
+ReadOnly=true
+
+Pod=immich.pod
+
+HealthCmd=valkey-cli ping
+HealthInterval=10s
+HealthRetries=5
+HealthStartPeriod=10s
+Notify=healthy
+
+AutoUpdate=registry
+
+[Service]
+Restart=always
+RestartSec=60s
+
+[Install]
+WantedBy=default.target
+
