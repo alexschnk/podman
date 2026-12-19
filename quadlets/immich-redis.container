@@ -20,6 +20,8 @@ Notify=healthy
 
 AutoUpdate=registry
 
+Exec=--save "" --appendonly no
+
 [Service]
 Restart=always
 RestartSec=60s
