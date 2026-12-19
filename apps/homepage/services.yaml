@@ -90,16 +90,6 @@
         href: https://auth.homelab.ru
         description: Сервер аутентификации и авторизации
 
-    - Syncthing:
-        icon: syncthing.png
-        href: https://syncthing.homelab.ru
-        description: Синхронизация файлов
-
-    - Syncthing:
-        icon: syncthing.png
-        href: https://127.0.0.1:8384
-        description: Синхронизация файлов. Клиент ПК
-
     - SFTPGo:
         icon: sftpgo.png
         href: https://sftpgo.homelab.ru
